@@ -3,7 +3,7 @@
 <!-- TECH_STACK_START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg">
-  <img alt="Languages: TypeScript 66.1%, Python 9.8%, PHP 8.7%, HTML 5.4%, Ruby 3.9%, JavaScript 3.4%, CSS 1.6%, Other 1.3% / Frameworks: Next.js 12, Django 4, Rails 4, Express 2, FastAPI 2, Flask 2, Hono 2, Nuxt 1" src="assets/tech-stack-light.svg">
+  <img alt="Languages: TypeScript 67.6%, Python 11.7%, PHP 7.5%, HTML 4.6%, Ruby 3.4%, JavaScript 2.9%, CSS 1.3%, Other 1.1% / Frameworks: Next.js 12, Django 4, Rails 4, Express 2, FastAPI 2, Flask 2, Hono 2, Nuxt 1" src="assets/tech-stack-light.svg">
 </picture>
 <!-- TECH_STACK_END -->
 
@@ -38,5 +38,5 @@
 ---
 
 <!-- LAST_UPDATED_START -->
-_Last updated: 2026-11-23 13:42 JST_
+_Last updated: 2026-11-30 14:03 JST_
 <!-- LAST_UPDATED_END -->
