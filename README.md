@@ -3,7 +3,7 @@
 <!-- TECH_STACK_START -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg">
-  <img alt="Languages: TypeScript 67.6%, Python 11.7%, PHP 7.5%, HTML 4.6%, Ruby 3.4%, JavaScript 2.9%, CSS 1.3%, Other 1.1% / Frameworks: Next.js 12, Django 4, Rails 4, Express 2, FastAPI 2, Flask 2, Hono 2, Nuxt 1" src="assets/tech-stack-light.svg">
+  <img alt="Languages: TypeScript 67.5%, Python 12.8%, PHP 7.0%, HTML 4.3%, Ruby 3.1%, JavaScript 2.8%, CSS 1.4%, Other 1.0% / Frameworks: Next.js 12, Django 4, Rails 4, Express 2, FastAPI 2, Flask 2, Hono 2, Nuxt 1" src="assets/tech-stack-light.svg">
 </picture>
 <!-- TECH_STACK_END -->
 
@@ -16,7 +16,7 @@
 <a href="https://github.com/ot-nemoto/daily-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/daily-hub-dark.svg"><img alt="daily-hub: Make your team&#x27;s &quot;done today, doing tomorrow&quot; visible. Discuss reports in comments and look back with daily and monthly views." src="assets/projects/daily-hub-light.svg" width="200"></picture></a>
 <a href="https://github.com/ot-nemoto/eval-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/eval-hub-dark.svg"><img alt="eval-hub: Move your annual reviews out of spreadsheets. Keep self-evaluations, reviewer evaluations, and comments in one place, year by year." src="assets/projects/eval-hub-light.svg" width="200"></picture></a>
 <a href="https://github.com/ot-nemoto/github-issue-viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/github-issue-viewer-dark.svg"><img alt="github-issue-viewer: A personal, client-side web app that unifies GitHub issues and pull requests across multiple repositories into a single, filterable list. Authenticate with your own personal access token, add or remove repositories on the fly, filter by type, status, and label, and browse everything in one place." src="assets/projects/github-issue-viewer-light.svg" width="200"></picture></a>
-<a href="https://github.com/ot-nemoto/joseniq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/joseniq-dark.svg"><img alt="joseniq: Design a Sengoku-era castle by placing facilities and generals, then send troops and generals to besiege it. Runs entirely in your browser." src="assets/projects/joseniq-light.svg" width="200"></picture></a>
+<a href="https://github.com/ot-nemoto/haccoli"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/haccoli-dark.svg"><img alt="haccoli" src="assets/projects/haccoli-light.svg" width="200"></picture></a>
 <a href="https://github.com/ot-nemoto/link-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/link-hub-dark.svg"><img alt="link-hub: Bring scattered links together, grouped by tag and domain. Your personal bookmark hub." src="assets/projects/link-hub-light.svg" width="200"></picture></a>
 <a href="https://github.com/ot-nemoto/partally"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/partally-dark.svg"><img alt="partally: Join with a single QR scan. Share photos with everyone, earn points with favorites and quizzes, and enjoy the rankings and prizes at your party or event." src="assets/projects/partally-light.svg" width="200"></picture></a>
 </p>
@@ -38,5 +38,5 @@
 ---
 
 <!-- LAST_UPDATED_START -->
-_Last updated: 2026-11-30 14:03 JST_
+_Last updated: 2026-12-07 14:09 JST_
 <!-- LAST_UPDATED_END -->
